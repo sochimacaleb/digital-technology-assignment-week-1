@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo 2 - Forms and Input Types</title>
+</head>
+<body>
+    <form action="/register" method="POST">
+
+        <!-- <fieldset> groups related controls; <legend> labels the whole group-->
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <!--Always pair a <label> with its input using matching for / id attributes-->
+                    <label for="fullname">Full Name</label>
+                    <input type="fullname" id="fullname" name="fullname" placeholder="e.g. Ambrose Sochima"><br>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="sochimacaleb@gmail.com"><br>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone number" name="phone" placeholder="08087378916"><br>
+
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob">
+            </fieldset>
+
+            <fieldset>
+                <legend>Course Preference</legend>
+
+                <!-- Radio buttons: only ONE can be selected per shared "name" group -->
+                 <p>Preferred Track</p>
+                 <label><input type="radio" name="track" value="Frontend"></label>
+                 <label><input type="radio" name="track" value="Backend"></label>
+
+                 <!-- Checkboxes: any number can be selected independently-->
+                  <p>Which days work for you?</p>
+                  <label><input type="checkbox" name="days" value="mon">Monday</label>
+                  <label><input type="checkbox" name="days" value="wed">Wednesday</label>
+                  <label><input type="checkbox" name="days" value="fri">Friday</label>
+
+                  <!-- <select> gives users a dropdown of fixed choices-->
+                    <label for="level">Experience Level</label>
+                    <select id="level" name="level">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                    </select>
+
+                    <!-- <texterea> allows multi=line free text-->
+                        <label for="goals">Your Learning Goals</label>
+                        <textarea name="goals" id="goals" rows="4" placeholder="Tell us what you want to achieve"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit Registraction</button>
+    </form>
+</body>
+</html>
