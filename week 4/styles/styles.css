@@ -1,0 +1,44 @@
+*,body,html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #c7c4c4;
+    overflow: auto;
+}
+#container{
+    background-color: #333;
+    width: 500px;
+    height: 2000px;
+    border: 2px solid yellow;
+    margin: 20px auto;
+    font-size: 40px;
+    position: relative;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    color: #fff;
+    font-size: 24px;
+}
+.box2{
+    width: 150px;
+    height: 150px;
+    background-color: #fff;
+    color: #000;
+    font-size: 24px;
+    position: fixed;
+    top: 40px;
+    /* bottom: 40px;
+   right: 50px; */
+}
+.box3{
+    width: 200px;
+    height: 200px;
+    background-color: #00f;
+    color: #fff;
+    font-size: 24px;
+}

@@ -1,0 +1,42 @@
+*,body,html{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #808000;
+    overflow: auto;
+}
+#parent-div{
+    background-color: black;
+    height: 800px;
+    width: 800px;
+    /* margin: 10px; */
+}
+.boxa{
+    width: 70px;
+    height: 70px;
+    background-color: #cd5c5c;
+}
+.boxb{
+    width: 100px;
+    height: 100px;
+    background-color: #e9967a;
+}
+.boxc{
+    width: 150px;
+    height: 150px;
+    background-color: #ff00ff;
+    position: sticky;
+    top: 24px;
+}
+.boxd{
+    width: 200px;
+    height: 200px;
+    background-color: #00ff00;
+}
+.boxe{
+    width: 250px;
+    height: 250px;
+    background-color: #808080;
+}
